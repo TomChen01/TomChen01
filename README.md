@@ -1,18 +1,20 @@
-## Hi, I'm Hongyi (Tom) Chen
+[![Hi, I’m Hongyi (Tom) Chen](https://raw.githubusercontent.com/TomChen01/TomChen01/main/header.svg)](https://tomchen01.github.io/)
 
-[Website](https://tomchen01.github.io/) · [Research & experience](https://tomchen01.github.io/about/) · [Course notes](https://tomchen01.github.io/notes/) · [LinkedIn](https://linkedin.com/in/tomchen17)
+<p align="center"><a href="https://tomchen01.github.io/">Website</a> &nbsp; · &nbsp; <a href="https://tomchen01.github.io/about/">Experience</a> &nbsp; · &nbsp; <a href="https://tomchen01.github.io/notes/">Notes</a> &nbsp; · &nbsp; <a href="https://linkedin.com/in/tomchen17">LinkedIn</a></p>
 
-I study Data Science at The Chinese University of Hong Kong, Shenzhen. In fall 2025, I studied computer science as a visiting student at UC Berkeley.
+I study Data Science at **CUHK-Shenzhen**. In fall 2025, I was a visiting computer science student at **UC Berkeley**.
 
-I’m interested in **post-training and sequential decision-making in AI agents**. When an agent’s plan goes wrong, what kind of training feedback helps it recognize the mistake and change course?
+My interests span **post-training, agentic AI, and sequential decision-making**.
 
-### Research
+> When an agent’s plan goes wrong, what kind of training feedback helps it recognize the mistake and change course?
+
+## Research
 
 - **Language model editing** — I compared FiNE and ROME on Pythia-6.9B to see how changing one fact affects answers to unrelated questions.
 - **[SkinGPT-X](https://github.com/healme-225040511/Skingpt_X)** — I evaluated where language model agents made diagnostic errors in dermatology cases.
 - **CardioFormer** — I adapt pretrained models of electronic health records to infer missing clinical measurements and forecast changes in troponin levels.
 
-### Selected software
+## Selected software
 
 | Project | What it does |
 | --- | --- |
