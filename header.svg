@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 195" width="900" height="195">
+<title>Hi, I'm Hongyi (Tom) Chen</title>
+<defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.2" fill="#39465b"/></pattern></defs>
+<rect width="900" height="195" rx="18" fill="#111827"/><rect x="580" y="15" width="300" height="165" fill="url(#dots)"/>
+<g font-family="system-ui, sans-serif"><text x="38" y="69" font-size="29" fill="#a5cbff">Hi, I’m</text><text x="35" y="133" font-size="49" font-weight="700" letter-spacing="-1.5" fill="#f9fafb">Hongyi (Tom) Chen</text></g>
+<g fill="none" stroke-width="3"><path d="M670 110 H810 M670 110 C730 110 710 150 770 150 H830" stroke="#64748b" stroke-dasharray="5 6"/><path d="M590 110 H670 C730 110 710 50 770 50 H830" stroke="#93c5fd"/></g>
+<g fill="#111827" stroke-width="3" stroke="#93c5fd"><circle cx="590" cy="110" r="6"/><circle cx="670" cy="110" r="8"/><circle cx="830" cy="50" r="14"/><circle cx="830" cy="50" r="5" fill="#93c5fd"/></g><g fill="#64748b"><circle cx="810" cy="110" r="5"/><circle cx="830" cy="150" r="5"/></g></svg>
